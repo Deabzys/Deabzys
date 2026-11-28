@@ -18,7 +18,7 @@ I'm a **Software Engineering** undergraduate student at UniCesumar and an indepe
 Beyond code, I enjoy creative production, including music composition, screenwriting, and digital art, and I stream live coding sessions on Twitch.
 
 - 🎓 Pursuing a Bachelor's degree in **Software Engineering** (UniCesumar)
-- 🦀 Building foundational projects in **C#** and **Rust** to deepen my knowledge of performance, memory management, and procedural audio synthesis
+- 🦀 Building foundational projects in **C#** and **Rust** to deepen my knowledge of performance, memory management.
 
 ---
 
