@@ -18,9 +18,7 @@ I'm a **Software Engineering** undergraduate student at UniCesumar and an indepe
 Beyond code, I enjoy creative production, including music composition, screenwriting, and digital art, and I stream live coding sessions on Twitch.
 
 - 🎓 Pursuing a Bachelor's degree in **Software Engineering** (UniCesumar)
-- 🕹️ Developing a *Jujutsu Kaisen*-inspired game in Roblox Studio (currently in a closed community phase)
 - 🦀 Building foundational projects in **C#** and **Rust** to deepen my knowledge of performance, memory management, and procedural audio synthesis
-- 🎥 Streaming live coding and game development on Twitch
 
 ---
 
@@ -50,10 +48,4 @@ Beyond code, I enjoy creative production, including music composition, screenwri
 - **Automation & Data:** Python scripting, automated workflows, and data analysis using Excel, Power BI, and applied statistics.
 
 ---
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
-
 </div>
