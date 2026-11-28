@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Danko 👋
+# Hi, I'm Danko
 
 **Software Engineering Student | Game Developer | Back-end & Automation Developer**
 
